@@ -7,6 +7,17 @@
 <meta name="claude:search" content="Sitio web de TEW (Technology Evolution Web), un estudio que diseña y desarrolla páginas web, tiendas en línea y sistemas a medida para empresas. Muestra servicios, proceso de trabajo, paquetes, un proyecto realizado, preguntas frecuentes y un formulario para pedir cotización. Estilo oscuro tecnológico en azul eléctrico, cian y violeta, como una landing page de agencia digital.">
 <meta name="description" content="TEW diseña y desarrolla páginas web, tiendas en línea y sistemas a medida para empresas. Pide tu cotización sin costo.">
 <link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo-original.png">
+<link rel="canonical" href="https://jenniferlopez16.github.io/tew-web/">
+<meta property="og:url" content="https://jenniferlopez16.github.io/tew-web/">
+<meta property="og:locale" content="es_GT">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="TEW · Páginas web para empresas">
+<meta name="twitter:description" content="Páginas web, tiendas en línea y sistemas a medida para empresas.">
+<meta name="twitter:image" content="https://jenniferlopez16.github.io/tew-web/logo-original.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"TEW · Technology Evolution Web","alternateName":"TEW","url":"https://jenniferlopez16.github.io/tew-web/","logo":"https://jenniferlopez16.github.io/tew-web/logo-original.png","image":"https://jenniferlopez16.github.io/tew-web/logo-original.png","description":"Diseño y desarrollo de páginas web, tiendas en línea, landing pages y sistemas a medida para empresas.","areaServed":"GT","knowsLanguage":"es","serviceType":["Diseño de páginas web","Tiendas en línea","Landing pages","Sistemas a medida","Posicionamiento SEO","Mantenimiento web"]}
+</script>
 <meta property="og:title" content="TEW · Páginas web para empresas">
 <meta property="og:description" content="Diseñamos y desarrollamos páginas web, tiendas en línea y sistemas a medida para empresas. Pide tu cotización sin costo.">
 <meta property="og:image" content="https://jenniferlopez16.github.io/tew-web/logo-original.png">
@@ -98,6 +109,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .plan.top{border:2px solid var(--cyan)}
 .plan .tag{align-self:flex-start;background:var(--cyan);color:#05122a;font-size:13px;font-weight:700;padding:4px 12px;border-radius:99px}
 .plan .for{color:var(--mute);font-size:15px}
+.plan .price{font:700 26px "Space Grotesk",sans-serif;color:var(--cyan);margin:-6px 0 0}
+.plan .price.q{font-size:17px}
 .plan ul{margin:0;padding:0 0 0 20px;display:grid;gap:8px;font-size:15px;flex:1}
 .plan li::marker{color:var(--cyan)}
 .plan .btn{width:100%}
@@ -107,6 +120,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .case .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
 @media(max-width:900px){.case .wrap{grid-template-columns:1fr}}
 .case .lead{margin:16px 0 24px}
+.wins{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.wins li{padding-left:28px;position:relative;color:var(--mute)}
+.wins li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:4px;background:var(--cyan);box-shadow:0 0 10px rgba(34,227,255,.6)}
+.wins b{color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{font-size:14px;padding:7px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
 .case svg{width:100%;height:auto;display:block}
@@ -135,6 +152,7 @@ input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var
 textarea{min-height:120px;resize:vertical}
 #out{display:none;grid-column:1/-1;background:var(--bg);border:1px solid var(--cyan);border-radius:12px;padding:16px;gap:12px}
 #out.show{display:grid}
+.okmsg{margin:0;color:var(--ink);font-weight:600}
 #out pre{margin:0;white-space:pre-wrap;font:14px/1.5 Inter,sans-serif;color:var(--mute)}
 #out .cta .btn{min-height:44px}
 
@@ -199,6 +217,17 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
 @keyframes rise{0%{opacity:0;transform:translateY(0)}20%{opacity:.8}100%{opacity:0;transform:translateY(-180px)}}
 @media(max-width:900px){.bot{top:20%}}
 @media(prefers-reduced-motion:reduce){.body,.body img,.aura,.ring,.scan,.shadow{animation:none!important}.scan,.dots{display:none}.reveal{opacity:1;transform:none;transition:none}.tilt{transition:none}}
+
+.mini{position:fixed;right:14px;bottom:14px;z-index:20;border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:flex-end;gap:6px;
+  opacity:0;transform:translateY(24px) scale(.8);pointer-events:none;transition:opacity .4s,transform .4s}
+.mini.on{opacity:1;transform:none;pointer-events:auto}
+.mini img{height:74px;width:auto;filter:drop-shadow(0 0 8px rgba(34,227,255,.6));animation:hover 3.4s ease-in-out infinite}
+.mini:focus-visible{outline:3px solid var(--cyan);outline-offset:4px;border-radius:12px}
+.mbub{max-width:200px;font:600 13px/1.35 Inter,sans-serif;color:#05122a;background:var(--cyan);padding:8px 12px;border-radius:12px 12px 2px 12px;
+  box-shadow:0 0 18px rgba(34,227,255,.45);margin-bottom:46px;text-align:left;opacity:0;transform:translateX(8px);transition:opacity .35s,transform .35s}
+.mbub.show{opacity:1;transform:none}
+@media(max-width:600px){.mini img{height:58px}.mbub{max-width:160px;font-size:12.5px;margin-bottom:34px}}
+@media(prefers-reduced-motion:reduce){.mini img{animation:none}.mini,.mbub{transition:none}}
 </style>
 </head>
 <body>
@@ -349,6 +378,7 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
     <div>
       <h2>Proyecto real: sistema para un taller de reparaciones</h2>
       <p class="lead">Desarrollamos la plataforma con la que el taller recibe equipos, da seguimiento a cada orden y entrega comprobantes. Sus clientes consultan en línea el estado de su reparación sin tener que llamar.</p>
+      <ul class="wins" id="wins"></ul>
       <div class="chips" id="chips"></div>
     </div>
     <div aria-hidden="true">
@@ -412,12 +442,18 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
       <label class="full">Cuéntanos un poco más<textarea id="f-msg" placeholder="Ej.: queremos una página para mostrar nuestros productos y recibir pedidos por WhatsApp."></textarea></label>
       <button class="btn pri full" type="submit">Preparar mi mensaje</button>
       <div id="out" aria-live="polite">
+        <p id="out-msg" class="okmsg"></p>
         <pre id="out-txt"></pre>
         <div class="cta" id="out-btns"></div>
       </div>
     </form>
   </div>
 </section>
+
+<button class="mini" id="mini" type="button" aria-label="Robot TEW: ir al formulario de cotización">
+  <span class="mbub" id="mbub"></span>
+  <img src="logo.png" alt="">
+</button>
 
 <footer>
   <div class="wrap">
@@ -430,6 +466,8 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
 {
   // Datos de contacto: escribe aquí tu número de WhatsApp (con código de país, solo dígitos) y tu correo.
   const CONTACT = { whatsapp: '', email: '' };
+  // Precios de los paquetes: escribe por ejemplo 'Desde Q1,500'. Si lo dejas vacío dice "Cotización personalizada".
+  const PRICES = { 'Esencial': '', 'Profesional': '', 'A medida': '' };
 
   const icon = p => `<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg></span>`;
   const services = [
@@ -458,8 +496,15 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
     ['Profesional','Para empresas que quieren mostrar todo lo que ofrecen.',['Sitio de hasta 6 secciones','Galería de productos o servicios','Formulario y optimización para Google','Panel para editar tu contenido','1 mes de soporte incluido'],true],
     ['A medida','Para procesos internos o ventas en línea.',['Tienda en línea o sistema a medida','Usuarios y permisos','Reportes y comprobantes en PDF','Integraciones con tus herramientas','Plan de mantenimiento'],false]
   ];
-  document.getElementById('plans').innerHTML = plans.map(([t,f,l,top]) => `<article class="plan${top?' top':''}">${top?'<span class="tag">El más elegido</span>':''}<h3>${t}</h3><p class="for">${f}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a href="#contacto" class="btn ${top?'pri':'sec'}" data-plan="${t}">Cotizar ${t}</a></article>`).join('');
+  document.getElementById('plans').innerHTML = plans.map(([t,f,l,top]) => `<article class="plan${top?' top':''}">${top?'<span class="tag">El más elegido</span>':''}<h3>${t}</h3><p class="price${PRICES[t] ? '' : ' q'}">${PRICES[t] || 'Cotización personalizada'}</p><p class="for">${f}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a href="#contacto" class="btn ${top?'pri':'sec'}" data-plan="${t}">Cotizar ${t}</a></article>`).join('');
 
+  const wins = [
+    ['Adiós al cuaderno','cada orden queda registrada con su estado y su historial.'],
+    ['Menos llamadas','el cliente consulta en línea cómo va su reparación.'],
+    ['Comprobantes al instante','en PDF, listos para imprimir o compartir.'],
+    ['Cada quien en lo suyo','permisos por empleado para recepción, taller y entrega.']
+  ];
+  document.getElementById('wins').innerHTML = wins.map(([b,t]) => `<li><b>${b}:</b> ${t}</li>`).join('');
   const chips = ['Recepción de equipos','Seguimiento de órdenes','Consulta pública del estado','Comprobantes en PDF','Inventario y catálogo','Permisos por empleado','Funciona en celular'];
   document.getElementById('chips').innerHTML = chips.map(c => `<span>${c}</span>`).join('');
 
@@ -501,6 +546,13 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
     if (CONTACT.email) btns.push(`<a class="btn sec" href="mailto:${esc(CONTACT.email)}?subject=${encodeURIComponent('Cotización TEW')}&body=${encodeURIComponent(txt)}">Enviar por correo</a>`);
     btns.push('<button type="button" class="btn sec" id="copy">Copiar mensaje</button>');
     document.getElementById('out-btns').innerHTML = btns.join('');
+    const okmsg = document.getElementById('out-msg');
+    okmsg.textContent = (wa || CONTACT.email)
+      ? '¡Listo, ' + v('f-name') + '! Tu mensaje está preparado. Elige cómo enviárnoslo:'
+      : '¡Listo, ' + v('f-name') + '! Tu mensaje está preparado. Cópialo para enviárnoslo:';
+    document.querySelectorAll('#out-btns a').forEach(a => a.addEventListener('click', () => {
+      okmsg.textContent = 'Se abrió tu ' + (a.href.startsWith('mailto') ? 'correo' : 'WhatsApp') + ' con el mensaje. Solo presiona enviar y te respondemos pronto.';
+    }));
     document.getElementById('out').classList.add('show');
     document.getElementById('copy').addEventListener('click', async ev => {
       try { await navigator.clipboard.writeText(txt); ev.target.textContent = 'Copiado'; }
@@ -546,6 +598,30 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
   bot.addEventListener('click', greet);
   bot.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); greet(); } });
   bot.addEventListener('mouseenter', () => play('wave'));
+
+  // mini robot: aparece al salir de la portada y comenta cada sección
+  const mini = document.getElementById('mini'), mbub = document.getElementById('mbub');
+  const tips = {
+    servicios: 'Hacemos desde una landing hasta tu sistema interno',
+    proceso: 'Tú apruebas cada paso antes de avanzar',
+    paquetes: '¿No sabes cuál elegir? Te asesoro sin costo',
+    proyecto: 'Este sistema lo construimos nosotros',
+    preguntas: '¿Otra duda? Escríbenos',
+    contacto: ''
+  };
+  let mT;
+  const mSay = t => { clearTimeout(mT); mbub.textContent = t; mbub.classList.toggle('show', !!t); if (t) mT = setTimeout(() => mbub.classList.remove('show'), 5000); };
+  new IntersectionObserver(([e]) => { mini.classList.toggle('on', !e.isIntersecting); if (e.isIntersecting) mSay(''); }, {threshold:.15})
+    .observe(document.getElementById('inicio'));
+  let cur = '';
+  const secIO = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting && e.target.id !== cur) { cur = e.target.id; if (mini.classList.contains('on')) mSay(tips[cur]); }
+  }), {rootMargin:'-45% 0px -45% 0px'});
+  Object.keys(tips).forEach(id => secIO.observe(document.getElementById(id)));
+  mini.addEventListener('click', () => {
+    mSay('¡Vamos a cotizar!');
+    document.getElementById('contacto').scrollIntoView({behavior: calm ? 'auto' : 'smooth'});
+  });
   if (!calm && matchMedia('(pointer:fine)').matches) {
     const hero = document.getElementById('inicio');
     hero.addEventListener('pointermove', e => {
