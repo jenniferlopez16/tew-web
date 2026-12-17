@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jenniferlopez16.github.io/tew-web/sitemap.xml
+Sitemap: https://technologyevolutionweb.netlify.app/sitemap.xml
