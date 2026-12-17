@@ -16,7 +16,7 @@
 <meta name="twitter:description" content="Páginas web, tiendas en línea y sistemas a medida para empresas.">
 <meta name="twitter:image" content="https://jenniferlopez16.github.io/tew-web/logo-original.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"TEW · Technology Evolution Web","alternateName":"TEW","url":"https://jenniferlopez16.github.io/tew-web/","logo":"https://jenniferlopez16.github.io/tew-web/logo-original.png","image":"https://jenniferlopez16.github.io/tew-web/logo-original.png","description":"Diseño y desarrollo de páginas web, tiendas en línea, landing pages y sistemas a medida para empresas.","areaServed":"GT","knowsLanguage":"es","serviceType":["Diseño de páginas web","Tiendas en línea","Landing pages","Sistemas a medida","Posicionamiento SEO","Mantenimiento web"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"TEW · Technology Evolution Web","alternateName":"TEW","url":"https://jenniferlopez16.github.io/tew-web/","logo":"https://jenniferlopez16.github.io/tew-web/logo-original.png","image":"https://jenniferlopez16.github.io/tew-web/logo-original.png","description":"Diseño y desarrollo de páginas web, tiendas en línea, landing pages y sistemas a medida para empresas.","telephone":"+502 4244 0352","areaServed":"GT","knowsLanguage":"es","serviceType":["Diseño de páginas web","Tiendas en línea","Landing pages","Sistemas a medida","Posicionamiento SEO","Mantenimiento web"]}
 </script>
 <meta property="og:title" content="TEW · Páginas web para empresas">
 <meta property="og:description" content="Diseñamos y desarrollamos páginas web, tiendas en línea y sistemas a medida para empresas. Pide tu cotización sin costo.">
@@ -160,6 +160,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-si
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 footer .wrap>span:first-child{display:flex;align-items:center;gap:10px}
 footer img{height:34px;width:auto}
+footer a,#ways a{color:var(--cyan);text-decoration:none}
+footer a:hover,#ways a:hover{text-decoration:underline}
 @media(prefers-reduced-motion:no-preference){.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}.float{animation:f 4s ease-in-out infinite}@keyframes f{50%{transform:translateY(-8px)}}}
 
 /* ---- futurista ---- */
@@ -459,13 +461,14 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
   <div class="wrap">
     <span><img src="logo.png" alt=""><span>© <span id="yr"></span> TEW · Technology Evolution Web</span></span>
     <span>Páginas web, tiendas en línea y sistemas a medida para empresas.</span>
+    <span>WhatsApp: <a href="https://wa.me/50242440352" target="_blank" rel="noopener">+502 4244 0352</a></span>
   </div>
 </footer>
 
 <script>
 {
   // Datos de contacto: escribe aquí tu número de WhatsApp (con código de país, solo dígitos) y tu correo.
-  const CONTACT = { whatsapp: '', email: '' };
+  const CONTACT = { whatsapp: '+502 4244 0352', email: '' };
   // Precios de los paquetes: escribe por ejemplo 'Desde Q1,500'. Si lo dejas vacío dice "Cotización personalizada".
   const PRICES = { 'Esencial': '', 'Profesional': '', 'A medida': '' };
 
@@ -523,7 +526,7 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;backg
 
   const wa = CONTACT.whatsapp.replace(/\D/g,'');
   const ways = [];
-  if (wa) ways.push(`<div>WhatsApp: <b>+${wa}</b></div>`);
+  if (wa) ways.push(`<div>WhatsApp: <a href="https://wa.me/${wa}" target="_blank" rel="noopener"><b>${CONTACT.whatsapp}</b></a></div>`);
   if (CONTACT.email) ways.push(`<div>Correo: <b>${CONTACT.email}</b></div>`);
   ways.push('<div>Atendemos empresas de cualquier tamaño, en persona o en línea.</div>');
   document.getElementById('ways').innerHTML = ways.join('');
